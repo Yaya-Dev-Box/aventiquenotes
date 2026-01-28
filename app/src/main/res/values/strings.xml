@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Aventique Notes</string>
+
+    <string name="unknown_error">Erreur inconnue</string>
+    <string name="failed_delete_note">Impossible de supprimer la note</string>
+    <string name="failed_create_note">Impossible de créer la note</string>
+    <string name="failed_modify_note">Impossible de modifier la note</string>
+    <string name="delete">Supprimer</string>
+    <string name="so_empty">So empty!</string>
+    <string name="task_management">Gestion des Tâches</string>
+    <string name="minimalist_v1">Minimaliste V1</string>
+    <string name="todo">À faire</string>
+    <string name="all">All</string>
+    <string name="active">Active</string>
+    <string name="completed">Completed</string>
+    <string name="new_task_ellipsis">Nouvelle tâche…</string>
+    <string name="add">Ajouter</string>
+    <string name="please_provide_title">Veuillez fournir un titre</string>
+    <string name="empty"></string>
+
+    <string name="checkedBracket">[x]</string>
+    <string name="emptyBracket">[ ]</string>
+
+</resources>
